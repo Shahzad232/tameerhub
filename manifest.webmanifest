@@ -1,0 +1,27 @@
+{
+  "background_color": "#ffffff",
+  "description": "Calculate wall, floor and roof construction cost per square foot in PKR. Works offline after install.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "/icon-512.png",
+      "type": "image/png"
+    }
+  ],
+  "id": "/",
+  "lang": "en",
+  "name": "TameerHub Construction Cost Calculator",
+  "orientation": "portrait",
+  "scope": "/",
+  "short_name": "TameerHub",
+  "start_url": "/",
+  "theme_color": "#102a4c"
+}
