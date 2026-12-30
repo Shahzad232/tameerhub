@@ -1,4 +1,4 @@
-const CACHE = 'tameerhub-v3';
+const CACHE = 'tameerhub-v4';
 const ASSETS = [
   '/',
   '/index.html',
